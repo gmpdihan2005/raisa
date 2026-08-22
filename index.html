@@ -1,0 +1,1275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Dear Raisa ❤️</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    min-height:100vh;
+    overflow-x:hidden;
+    font-family:'Poppins',sans-serif;
+    color:white;
+    background:
+        radial-gradient(circle at 15% 10%,#ff65a81f,transparent 28%),
+        radial-gradient(circle at 90% 80%,#ff14935c,transparent 30%),
+        linear-gradient(135deg,#120015,#35052c,#74104e,#b9216d);
+}
+
+/* Background glow */
+body:before,
+body:after{
+    content:"";
+    position:fixed;
+    width:350px;
+    height:350px;
+    border-radius:50%;
+    filter:blur(80px);
+    pointer-events:none;
+    z-index:0;
+}
+
+body:before{
+    background:#ff2d8d38;
+    left:-170px;
+    top:-120px;
+    animation:glow1 8s infinite alternate;
+}
+
+body:after{
+    background:#ff77c448;
+    right:-170px;
+    bottom:-150px;
+    animation:glow2 10s infinite alternate;
+}
+
+@keyframes glow1{
+    to{transform:translate(120px,100px) scale(1.3);}
+}
+
+@keyframes glow2{
+    to{transform:translate(-100px,-100px) scale(1.3);}
+}
+
+/* Main */
+.page{
+    position:relative;
+    z-index:1;
+    padding:15px 8px 70px;
+}
+
+.card{
+    width:100%;
+    max-width:680px;
+    margin:auto;
+    overflow:hidden;
+    border-radius:35px;
+    background:#ffffff12;
+    border:1px solid #ffffff30;
+    box-shadow:
+        0 30px 100px #00000075,
+        inset 0 1px 0 #ffffff40;
+    backdrop-filter:blur(22px);
+    -webkit-backdrop-filter:blur(22px);
+    animation:cardIn 1.2s ease;
+}
+
+@keyframes cardIn{
+    from{
+        opacity:0;
+        transform:translateY(60px) scale(.94);
+    }
+    to{
+        opacity:1;
+        transform:none;
+    }
+}
+
+/* Header */
+.header{
+    text-align:center;
+    padding:48px 18px 35px;
+    background:
+        linear-gradient(135deg,#ff24805c,#6e074c40);
+}
+
+.mini{
+    font-size:10px;
+    letter-spacing:4px;
+    text-transform:uppercase;
+    color:#ffd8ea;
+    margin-bottom:13px;
+}
+
+h1{
+    font-family:'Cormorant Garamond',serif;
+    font-size:58px;
+    line-height:1;
+    text-shadow:
+        0 0 15px #ffffff99,
+        0 0 45px #ff45a9aa;
+    animation:titleGlow 2s infinite alternate;
+}
+
+h1 span{
+    color:#ffd0e6;
+}
+
+.header p{
+    margin-top:18px;
+    font-size:12px;
+    line-height:1.8;
+    color:#ffe7f2;
+}
+
+@keyframes titleGlow{
+    to{
+        text-shadow:
+            0 0 20px white,
+            0 0 55px #ff4baacc,
+            0 0 90px #ff1b85aa;
+    }
+}
+
+/* Photo */
+.photo-area{
+    padding:35px 15px 20px;
+    display:flex;
+    justify-content:center;
+}
+
+.photo-frame{
+    width:265px;
+    height:320px;
+    padding:7px;
+    border-radius:28px;
+    background:linear-gradient(135deg,#fff,#ffb6d5,#fff);
+    box-shadow:
+        0 20px 60px #00000055,
+        0 0 35px #ff4ca866;
+    position:relative;
+    overflow:hidden;
+    animation:photoFloat 4s ease-in-out infinite;
+}
+
+.photo-frame img{
+    width:100%;
+    height:100%;
+    object-fit:contain;
+    object-position:center;
+    display:block;
+    border-radius:21px;
+    background:#190018;
+}
+
+.photo-frame:after{
+    content:"";
+    position:absolute;
+    width:65px;
+    height:150%;
+    top:-25%;
+    left:-100px;
+    background:linear-gradient(90deg,transparent,#ffffff80,transparent);
+    transform:rotate(20deg);
+    animation:shine 4s infinite;
+    pointer-events:none;
+}
+
+@keyframes photoFloat{
+    50%{transform:translateY(-8px);}
+}
+
+@keyframes shine{
+    0%{left:-100px;}
+    45%,100%{left:130%;}
+}
+
+/* Party */
+.party{
+    text-align:center;
+    font-size:27px;
+    letter-spacing:4px;
+    padding:12px;
+    animation:bounce 2s infinite;
+}
+
+@keyframes bounce{
+    50%{transform:translateY(-6px);}
+}
+
+/* Cake */
+.cake-section{
+    text-align:center;
+    padding:20px 15px 35px;
+}
+
+.section-title{
+    font-family:'Cormorant Garamond',serif;
+    font-size:34px;
+    color:#ffd5e8;
+}
+
+.subtitle{
+    color:#ffe7f3;
+    font-size:11px;
+    line-height:1.8;
+    margin:7px 0 15px;
+}
+
+.cake{
+    position:relative;
+    width:220px;
+    height:170px;
+    margin:auto;
+}
+
+.cake-bottom{
+    position:absolute;
+    left:20px;
+    bottom:5px;
+    width:180px;
+    height:60px;
+    border-radius:12px 12px 20px 20px;
+    background:linear-gradient(#ff6fa8,#bd185f);
+    box-shadow:0 15px 30px #00000040;
+}
+
+.cake-middle{
+    position:absolute;
+    left:30px;
+    bottom:55px;
+    width:160px;
+    height:48px;
+    border-radius:12px;
+    background:linear-gradient(#fff,#ff9bc4);
+}
+
+.cake-top{
+    position:absolute;
+    left:35px;
+    bottom:87px;
+    width:150px;
+    height:38px;
+    border-radius:50%;
+    background:#fff4f8;
+}
+
+.candle{
+    position:absolute;
+    left:103px;
+    bottom:119px;
+    width:15px;
+    height:42px;
+    border-radius:4px;
+    background:repeating-linear-gradient(45deg,#fff 0 5px,#ff4f96 5px 10px);
+    z-index:4;
+}
+
+.flame{
+    position:absolute;
+    left:-2px;
+    top:-27px;
+    width:19px;
+    height:28px;
+    border-radius:50%;
+    background:#ff9d00;
+    box-shadow:0 0 12px #ffb300,0 0 30px #ff6500;
+    animation:flame .5s infinite alternate;
+}
+
+@keyframes flame{
+    to{transform:scale(1.15) rotate(6deg);}
+}
+
+/* Message */
+.message{
+    margin:10px 18px 28px;
+    padding:30px 22px;
+    border-radius:28px;
+    background:#ffffff0d;
+    border:1px solid #ffffff22;
+    box-shadow:0 15px 45px #00000025;
+}
+
+.message-icon{
+    text-align:center;
+    font-size:38px;
+    animation:heart 1.3s infinite;
+}
+
+@keyframes heart{
+    50%{transform:scale(1.18);}
+}
+
+.message h2{
+    text-align:center;
+    font-family:'Cormorant Garamond',serif;
+    font-size:34px;
+    color:#ffd5e8;
+    margin:5px 0;
+}
+
+.divider{
+    text-align:center;
+    color:#ffc8df;
+    margin-bottom:20px;
+}
+
+.message p{
+    color:#ffeaf4;
+    font-size:13px;
+    line-height:2;
+    margin-bottom:18px;
+}
+
+.message .bangla{
+    color:#ffe0ee;
+}
+
+.final-wish{
+    text-align:center;
+    padding:17px;
+    border-radius:18px;
+    background:#ffffff10;
+    color:#ffd0e5;
+    font-family:'Cormorant Garamond',serif;
+    font-size:24px;
+    line-height:1.5;
+}
+
+/* Wish cards */
+.wishes{
+    padding:0 18px 30px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:14px;
+}
+
+.wish{
+    text-align:center;
+    padding:20px 12px;
+    border-radius:22px;
+    background:#ffffff0d;
+    border:1px solid #ffffff1c;
+    animation:floatCard 4s infinite ease-in-out;
+}
+
+.wish:nth-child(2){animation-delay:.5s}
+.wish:nth-child(3){animation-delay:1s}
+.wish:nth-child(4){animation-delay:1.5s}
+
+@keyframes floatCard{
+    50%{transform:translateY(-5px);}
+}
+
+.wish .emoji{
+    font-size:30px;
+}
+
+.wish h3{
+    color:#ffd3e7;
+    margin:7px 0;
+}
+
+.wish p{
+    color:#ffe9f3;
+    font-size:10px;
+    line-height:1.7;
+}
+
+.wish small{
+    display:block;
+    color:#ffcde1;
+    font-size:9px;
+    line-height:1.6;
+    margin-top:7px;
+}
+
+/* Gift */
+.gift-section{
+    text-align:center;
+    padding:30px 15px;
+}
+
+.gift-title{
+    font-family:'Cormorant Garamond',serif;
+    font-size:32px;
+    color:#ffd5e8;
+}
+
+.gift-hint{
+    font-size:11px;
+    line-height:1.8;
+    color:#ffe4f1;
+}
+
+.gift{
+    width:130px;
+    height:125px;
+    margin:28px auto 15px;
+    position:relative;
+    cursor:pointer;
+    animation:giftFloat 2s infinite ease-in-out;
+}
+
+@keyframes giftFloat{
+    50%{transform:translateY(-8px);}
+}
+
+.gift-box{
+    position:absolute;
+    left:15px;
+    bottom:0;
+    width:100px;
+    height:75px;
+    border-radius:8px;
+    background:linear-gradient(135deg,#ff579d,#b80c57);
+    box-shadow:0 15px 30px #00000045;
+}
+
+.ribbon{
+    position:absolute;
+    left:42px;
+    width:16px;
+    height:100%;
+    background:#ffd24d;
+}
+
+.lid{
+    position:absolute;
+    left:10px;
+    top:35px;
+    width:110px;
+    height:23px;
+    border-radius:6px;
+    background:#f95799;
+    z-index:3;
+    transition:.8s;
+}
+
+.bow{
+    position:absolute;
+    left:44px;
+    top:0;
+    font-size:40px;
+    z-index:5;
+    transition:.8s;
+}
+
+.gift.open .lid{
+    transform:translateY(-60px) rotate(-8deg);
+}
+
+.gift.open .bow{
+    transform:translateY(-65px) scale(1.2);
+    opacity:0;
+}
+
+.gift-message{
+    max-width:430px;
+    margin:auto;
+    padding:16px;
+    border-radius:18px;
+    background:#ffffff0c;
+    border:1px solid #ffffff1c;
+    color:#ffe5f1;
+    font-size:12px;
+    line-height:1.8;
+    opacity:0;
+    transform:translateY(10px);
+    transition:.7s;
+}
+
+.gift-message.show{
+    opacity:1;
+    transform:none;
+}
+
+/* Envelope */
+.letter-section{
+    text-align:center;
+    padding:35px 12px 40px;
+}
+
+.letter-title{
+    font-family:'Cormorant Garamond',serif;
+    font-size:34px;
+    color:#ffd5e8;
+}
+
+.letter-sub{
+    color:#ffe5f1;
+    font-size:11px;
+    line-height:1.8;
+    margin:7px 0 25px;
+}
+
+.envelope-area{
+    height:350px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    perspective:1000px;
+}
+
+.envelope{
+    width:300px;
+    height:195px;
+    position:relative;
+    cursor:pointer;
+}
+
+.env-back{
+    position:absolute;
+    inset:0;
+    border-radius:10px;
+    background:linear-gradient(145deg,#ff75ad,#bb165f);
+    z-index:1;
+}
+
+.letter{
+    position:absolute;
+    width:270px;
+    height:180px;
+    left:15px;
+    bottom:8px;
+    padding:15px;
+    border-radius:7px;
+    background:#fffafc;
+    color:#571c39;
+    z-index:2;
+    transition:1.2s cubic-bezier(.16,1,.3,1);
+    text-align:left;
+    box-shadow:0 10px 30px #00000030;
+}
+
+.letter h3{
+    font-family:'Cormorant Garamond',serif;
+    font-size:25px;
+    color:#a51c5b;
+    margin-bottom:7px;
+}
+
+.letter p{
+    font-size:9px;
+    line-height:1.7;
+    margin-bottom:7px;
+}
+
+.env-front{
+    position:absolute;
+    inset:0;
+    z-index:5;
+    pointer-events:none;
+    overflow:hidden;
+}
+
+.env-bottom{
+    position:absolute;
+    bottom:0;
+    left:0;
+    width:0;
+    height:0;
+    border-left:150px solid transparent;
+    border-right:150px solid transparent;
+    border-bottom:105px solid #cf276f;
+}
+
+.env-left{
+    position:absolute;
+    left:0;
+    bottom:0;
+    width:0;
+    height:0;
+    border-left:150px solid #ed5b9a;
+    border-top:98px solid transparent;
+}
+
+.env-right{
+    position:absolute;
+    right:0;
+    bottom:0;
+    width:0;
+    height:0;
+    border-right:150px solid #df3d80;
+    border-top:98px solid transparent;
+}
+
+.flap{
+    position:absolute;
+    left:0;
+    top:0;
+    width:0;
+    height:0;
+    border-left:150px solid transparent;
+    border-right:150px solid transparent;
+    border-top:105px solid #f05d9b;
+    transform-origin:top center;
+    transition:1s;
+    z-index:7;
+}
+
+.seal{
+    position:absolute;
+    left:50%;
+    top:78px;
+    transform:translateX(-50%);
+    width:45px;
+    height:45px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:#c51963;
+    border:3px solid #ffd0e4;
+    z-index:9;
+    transition:.6s;
+}
+
+.envelope.opened .flap{
+    transform:rotateX(180deg);
+    z-index:1;
+}
+
+.envelope.opened .letter{
+    transform:translateY(-135px);
+    height:230px;
+    z-index:8;
+}
+
+.envelope.opened .seal{
+    opacity:0;
+    transform:translateX(-50%) scale(.3);
+}
+
+.open-btn,
+.music-btn{
+    border:0;
+    padding:13px 22px;
+    border-radius:50px;
+    color:white;
+    font-family:'Poppins',sans-serif;
+    font-size:11px;
+    font-weight:600;
+    cursor:pointer;
+    background:linear-gradient(135deg,#ff4d98,#bd1b67);
+    box-shadow:0 10px 30px #00000035;
+    transition:.3s;
+}
+
+.open-btn:hover,
+.music-btn:hover{
+    transform:translateY(-3px) scale(1.04);
+}
+
+.note{
+    color:#ffdce9;
+    font-size:9px;
+    margin-top:10px;
+}
+
+/* Footer */
+.footer{
+    text-align:center;
+    padding:30px 15px 45px;
+    background:#00000015;
+}
+
+.footer h2{
+    font-family:'Cormorant Garamond',serif;
+    font-size:38px;
+    color:#ffd5e8;
+}
+
+.footer p{
+    color:#ffe6f1;
+    font-size:11px;
+    line-height:1.8;
+    margin-top:8px;
+}
+
+/* Music */
+.music{
+    position:fixed;
+    right:15px;
+    bottom:15px;
+    z-index:1000;
+}
+
+/* Balloons */
+.balloon{
+    position:fixed;
+    bottom:-80px;
+    z-index:2;
+    pointer-events:none;
+    font-size:40px;
+    animation:balloonUp linear infinite;
+}
+
+.b1{left:5%;animation-duration:11s}
+.b2{left:25%;animation-duration:14s;animation-delay:2s}
+.b3{left:48%;animation-duration:12s;animation-delay:4s}
+.b4{left:72%;animation-duration:15s;animation-delay:1s}
+.b5{left:90%;animation-duration:10s;animation-delay:3s}
+
+@keyframes balloonUp{
+    0%{
+        transform:translateY(0) rotate(-8deg);
+        opacity:0;
+    }
+    10%{opacity:1}
+    100%{
+        transform:translateY(-120vh) rotate(8deg);
+        opacity:0;
+    }
+}
+
+/* Confetti */
+.confetti{
+    position:fixed;
+    top:-20px;
+    width:8px;
+    height:14px;
+    z-index:2000;
+    pointer-events:none;
+    background:linear-gradient(135deg,#ffd24d,#ff4d9a);
+    animation:fall 3s linear forwards;
+}
+
+@keyframes fall{
+    to{
+        transform:translateY(110vh) rotate(720deg);
+        opacity:0;
+    }
+}
+
+/* Mobile */
+@media(max-width:600px){
+
+    h1{
+        font-size:45px;
+    }
+
+    .photo-frame{
+        width:230px;
+        height:285px;
+    }
+
+    .wishes{
+        grid-template-columns:1fr;
+    }
+
+    .message{
+        margin-left:12px;
+        margin-right:12px;
+    }
+
+    .envelope{
+        transform:scale(.92);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Floating balloons -->
+<div class="balloon b1">🎈</div>
+<div class="balloon b2">🎈</div>
+<div class="balloon b3">🎈</div>
+<div class="balloon b4">🎈</div>
+<div class="balloon b5">🎈</div>
+
+<div class="page">
+
+<div class="card">
+
+<!-- HEADER -->
+<section class="header">
+
+<div class="mini">
+A Special Day For Someone Special
+</div>
+
+<h1>
+Happy Birthday <span>Raisa</span> ❤️
+</h1>
+
+<p>
+আজকের দিনটা একটু special,
+because today a truly wonderful person was born. ✨
+</p>
+
+</section>
+
+
+<!-- PHOTO -->
+<section class="photo-area">
+
+<div class="photo-frame">
+<img src="raisa.jpg" alt="Raisa">
+</div>
+
+</section>
+
+
+<div class="party">
+🎈 ✨ 🎉 🎂 🎁 💖 🎊 ✨ 🎈
+</div>
+
+
+<!-- CAKE -->
+<section class="cake-section">
+
+<div class="section-title">
+🎂 Make A Wish 🎂
+</div>
+
+<div class="subtitle">
+Close your eyes and make a beautiful wish.
+<br>
+চোখ বন্ধ করে তোমার মনের মতো একটা wish করো। ❤️
+</div>
+
+<div class="cake">
+
+<div class="candle">
+<div class="flame"></div>
+</div>
+
+<div class="cake-top"></div>
+<div class="cake-middle"></div>
+<div class="cake-bottom"></div>
+
+</div>
+
+</section>
+
+
+<!-- MESSAGE -->
+<section class="message">
+
+<div class="message-icon">💌</div>
+
+<h2>
+A Birthday Message For You
+</h2>
+
+<div class="divider">
+✦ ─────── ✦
+</div>
+
+<p>
+
+Dear Raisa,
+
+<br><br>
+
+Today is more than just another date on the calendar.
+It's the day a beautiful soul came into this world.
+
+I hope this new chapter brings you happiness,
+peace, success and countless beautiful memories.
+
+May you always have the courage to follow your dreams
+and the strength to keep moving forward.
+
+</p>
+
+<p class="bangla">
+
+আর এবার একটু বাংলায় বলি... 🌸
+
+<br><br>
+
+তুমি সত্যিই অনেক ভালো একজন মানুষ।
+তোমার সুন্দর মন আর তোমার ভালো ব্যবহার
+তোমাকে অন্যদের থেকে আলাদা করে।
+
+জীবনে তুমি অনেক অনেক দূর এগিয়ে যাও।
+তোমার প্রতিটা স্বপ্ন একদিন সত্যি হোক,
+আর তুমি নিজের পছন্দের একটা সুন্দর জীবন তৈরি করতে পারো।
+
+যত বাধাই আসুক, কখনো নিজের উপর বিশ্বাস হারিয়ো না।
+মনে রেখো—তুমি অনেক বেশি capable,
+অনেক বেশি special। ✨
+
+<br><br>
+
+তোমার প্রতিটা দিন হাসিতে ভরে উঠুক,
+তোমার future হোক bright,
+আর তোমার জীবনে আসুক endless happiness,
+success আর সুন্দর সুন্দর memories। ❤️
+
+</p>
+
+<div class="final-wish">
+Happy Birthday, Dear Raisa! 🎂❤️
+<br>
+তোমার জন্য রইলো অনেক অনেক শুভকামনা। 🌸
+</div>
+
+</section>
+
+
+<!-- WISH CARDS -->
+<section class="wishes">
+
+<div class="wish">
+<div class="emoji">🌸</div>
+<h3>Happiness</h3>
+<p>May your life always be filled with genuine happiness.</p>
+<small>তোমার জীবন সবসময় আনন্দে ভরে উঠুক।</small>
+</div>
+
+<div class="wish">
+<div class="emoji">🚀</div>
+<h3>Success</h3>
+<p>May you achieve every dream you have ever wished for.</p>
+<small>জীবনে অনেক বড় হও এবং সফল হও।</small>
+</div>
+
+<div class="wish">
+<div class="emoji">✨</div>
+<h3>Dreams</h3>
+<p>Never stop dreaming and never stop believing.</p>
+<small>তোমার সব স্বপ্ন একদিন সত্যি হোক।</small>
+</div>
+
+<div class="wish">
+<div class="emoji">💖</div>
+<h3>Beautiful Future</h3>
+<p>May your future be brighter than you ever imagined.</p>
+<small>তোমার সামনে আসুক আরও সুন্দর ভবিষ্যৎ।</small>
+</div>
+
+</section>
+
+
+<!-- GIFT -->
+<section class="gift-section">
+
+<div class="gift-title">
+🎁 One Little Surprise
+</div>
+
+<div class="gift-hint">
+Tap the gift... 👀
+<br>
+গিফটটা একটু খুলে দেখো। ❤️
+</div>
+
+<div class="gift" id="gift">
+
+<div class="bow">🎀</div>
+
+<div class="lid"></div>
+
+<div class="gift-box">
+<div class="ribbon"></div>
+</div>
+
+</div>
+
+<div class="gift-message" id="giftMessage">
+
+✨ You are already a beautiful gift to the people around you. ✨
+
+<br>
+
+তোমার হাসিটা সবসময় এমনই থাকুক,
+আর জীবনের প্রতিটা মুহূর্ত সুন্দর হোক। ❤️
+
+</div>
+
+</section>
+
+
+<!-- ENVELOPE -->
+<section class="letter-section">
+
+<div class="letter-title">
+💌 One Last Little Surprise
+</div>
+
+<div class="letter-sub">
+There is something special inside...
+<br>
+ভেতরে তোমার জন্য একটা ছোট্ট message আছে। ❤️
+</div>
+
+<div class="envelope-area">
+
+<div class="envelope" id="envelope">
+
+<div class="env-back"></div>
+
+<div class="letter">
+
+<h3>
+Dear Raisa ❤️
+</h3>
+
+<p>
+I hope life gives you countless reasons to smile,
+dream and keep moving forward.
+</p>
+
+<p>
+তোমার জীবনের প্রতিটা নতুন chapter
+আগেরটার থেকেও সুন্দর হোক।
+তুমি তোমার স্বপ্নগুলো পূরণ করো,
+অনেক দূর এগিয়ে যাও এবং সবসময় ভালো থেকো। 🌸
+</p>
+
+<p>
+Never stop believing in yourself.
+Your best days are still ahead. ✨
+</p>
+
+</div>
+
+<div class="env-front">
+
+<div class="env-left"></div>
+<div class="env-right"></div>
+<div class="env-bottom"></div>
+
+</div>
+
+<div class="flap"></div>
+
+<div class="seal">
+❤️
+</div>
+
+</div>
+
+</div>
+
+<button class="open-btn" id="openBtn">
+💌 Open My Letter
+</button>
+
+<div class="note">
+Tap the envelope or button ✨
+</div>
+
+</section>
+
+
+<!-- FOOTER -->
+<section class="footer">
+
+<h2>
+Happy Birthday, Raisa! 🎂❤️
+</h2>
+
+<p>
+May you always keep smiling.
+<br>
+তোমার জীবন হোক সুন্দর, সফল আর আনন্দে ভরা। 🌸
+<br><br>
+Made with ❤️ & lots of wishes.
+</p>
+
+</section>
+
+</div>
+</div>
+
+
+<!-- MUSIC -->
+<audio id="music" loop preload="auto">
+    <source src="birthday.mp3" type="audio/mpeg">
+</audio>
+
+<div class="music">
+<button class="music-btn" id="musicBtn">
+🎵 Play Music
+</button>
+</div>
+
+
+<script>
+
+/* =========================
+   GIFT
+========================= */
+
+const gift = document.getElementById("gift");
+const giftMessage = document.getElementById("giftMessage");
+
+gift.addEventListener("click",function(){
+
+    gift.classList.toggle("open");
+
+    if(gift.classList.contains("open")){
+
+        giftMessage.classList.add("show");
+        confetti(100);
+
+    }else{
+
+        giftMessage.classList.remove("show");
+
+    }
+
+});
+
+
+/* =========================
+   ENVELOPE
+========================= */
+
+const envelope =
+document.getElementById("envelope");
+
+const openBtn =
+document.getElementById("openBtn");
+
+function toggleEnvelope(){
+
+    envelope.classList.toggle("opened");
+
+    if(envelope.classList.contains("opened")){
+
+        openBtn.innerHTML =
+        "💖 Close Letter";
+
+        confetti(80);
+
+    }else{
+
+        openBtn.innerHTML =
+        "💌 Open My Letter";
+
+    }
+
+}
+
+envelope.addEventListener(
+    "click",
+    toggleEnvelope
+);
+
+openBtn.addEventListener(
+    "click",
+    toggleEnvelope
+);
+
+
+/* =========================
+   CONFETTI
+========================= */
+
+function confetti(amount){
+
+    for(let i=0;i<amount;i++){
+
+        const piece =
+        document.createElement("div");
+
+        piece.className="confetti";
+
+        piece.style.left =
+        Math.random()*100+"vw";
+
+        piece.style.animationDuration =
+        (2+Math.random()*2)+"s";
+
+        piece.style.animationDelay =
+        Math.random()+ "s";
+
+        document.body.appendChild(piece);
+
+        setTimeout(function(){
+            piece.remove();
+        },5000);
+
+    }
+
+}
+
+
+/* =========================
+   MUSIC
+========================= */
+
+const music =
+document.getElementById("music");
+
+const musicBtn =
+document.getElementById("musicBtn");
+
+let playing=false;
+
+musicBtn.addEventListener(
+"click",
+function(){
+
+    if(!playing){
+
+        music.play()
+        .then(function(){
+
+            playing=true;
+
+            musicBtn.innerHTML =
+            "⏸ Pause Music";
+
+        })
+        .catch(function(){
+
+            musicBtn.innerHTML =
+            "🎵 Tap Again";
+
+        });
+
+    }else{
+
+        music.pause();
+
+        playing=false;
+
+        musicBtn.innerHTML =
+        "🎵 Play Music";
+
+    }
+
+});
+
+
+/* =========================
+   FIRST CELEBRATION
+========================= */
+
+window.addEventListener(
+"load",
+function(){
+
+    setTimeout(function(){
+        confetti(60);
+    },1000);
+
+});
+
+</script>
+
+</body>
+</html>
